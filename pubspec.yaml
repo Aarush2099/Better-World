@@ -11,7 +11,8 @@ dependencies:
     sdk: flutter
   flutter_localizations:
     sdk: flutter
-  intl: ^0.18.1
+  # Version is pinned by flutter_localizations for the installed SDK.
+  intl: any
 
   animated_text_kit: ^4.2.2
   image_picker: ^1.0.7
@@ -80,3 +81,4 @@ flutter:
     - assets/images/game_icon/
     - assets/sounds/
     - assets/animations/
+

@@ -1,3 +1,7 @@
 arb-dir: lib/l10n/arb
 template-arb-file: app_en.arb
 output-localization-file: app_localizations.dart
+output-dir: lib/l10n/gen
+# Needed on older Flutter SDKs (which the riverpod/freezed codegen still
+# requires); newer SDKs ignore it with a warning.
+synthetic-package: false
