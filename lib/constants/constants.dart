@@ -13,7 +13,8 @@ final class Constants {
   static const googleWalletIssuerEmail = 'ab20803@gmail.com';
   static const googleWalletPassClassEndangeredSpecies = 'endangered_species';
 
-  static const generativeAiModel = 'gemini-pro-vision';
+  // gemini-pro-vision is retired; see ai.google.dev/gemini-api/docs/deprecations.
+  static const generativeAiModel = 'gemini-3.8-flash';
 
   static const uploadToCloudSeconds = 7;
 }

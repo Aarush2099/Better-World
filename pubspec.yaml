@@ -50,7 +50,7 @@ dependencies:
   audioplayers: ^5.2.1
 
   url_launcher: ^6.2.5
-  google_generative_ai: ^0.2.2
+  google_generative_ai: ^0.4.7
   uuid: ^4.3.3
   add_to_google_wallet: ^0.0.3
   app_settings: ^5.1.1
